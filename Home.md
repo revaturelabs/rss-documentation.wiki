@@ -1,0 +1,3 @@
+Welcome to the Revature Swag Shop Documentation!
+
+This is a Java microservices project with many moving parts. This wiki is meant to provide information and help future batches further develop this project.
