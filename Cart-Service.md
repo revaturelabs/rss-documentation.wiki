@@ -1,3 +1,15 @@
+### Links
+
+* [Summary](#summary)
+* [CartController](#cartcontroller)
+  * [Endpoints](#endpoints)
+  * [Methods](#methods)
+* [CartItemController](#cartitemcontroller)
+  * [Endpoints](#endpoints-1)
+  * [Methods](#methods-1)
+
+#### Summary
+
 The cart microservice handles:
 
 - cart creation
@@ -14,6 +26,8 @@ These requests are handled by two controllers: **CartItemController and CartCont
 There is a DevController but it is for development purposes only and should probably be phased out in future iterations.
 
 Endpoints and methods are mapped out below.
+
+[Back to top](#links)
 
 ### CartController
 
@@ -69,6 +83,8 @@ public void deleteCartById(
 
 > Deletes a Cart from the database based on Cart ID.
 
+[Back to top](#links)
+
 ### CartItemController
 
 #### Endpoints
@@ -121,3 +137,5 @@ public void deleteCartItemById(
 ```
 
 > Deletes the CartItem object from the database based on CartItem ID
+
+[Back to top](#links)
