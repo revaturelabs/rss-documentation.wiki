@@ -137,32 +137,23 @@ public List<Quiz> getAllQuizzes()
 
 VERB | URL | USE
 --- | --- | ---
-POST | /acctype/type | admins can add account types to the database
-GET | /acctype/all | returns all account types
-PUT | /acctype/type/u | updates a current account type
+GET | /subject/obtain/all | getting a list of all subjects
+POST | /subject/admin/add | inserting a subject
 
 
 #### Methods
 
 ``` java
-public AccountType addAccountType(@RequestBody AccountType accType)
+public List<Subject> getAllSubjects()
 ```
 
-> As an admin can add account types to the database
+> INSERT DESCRIPTION HERE.
 
 ``` java
-public List<AccountType> getAllAccountType()
+public String insertSubject (@RequestBody Subject s)
 ```
 
-> Will pull all of the account types and return a list
-
-``` java
-public void updateAccountType(@RequestBody AccountType accType)
-```
-
-> Will update a current account type(for spelling errors, ect)
-
-[Back to top](#links)
+> INSERT DESCRIPTION HERE.
 
 ### UserQuizScoreController
 
