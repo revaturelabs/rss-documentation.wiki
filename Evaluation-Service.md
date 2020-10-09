@@ -17,7 +17,7 @@
 #### Summary
 
 The evaluation microservice handles:
-
+**EDIT THESE, THEY ARE CURRENTLY FROM THE ACCOUNT SERVICES**
 - user creation
 - user information updates
 - user authentication
@@ -40,49 +40,55 @@ Endpoints and methods are mapped out below.
 #### Endpoints
 VERB | URL | USE
 --- | --- | ---
-GET | /user/all | get all registered users
-POST | /user/new | add new user
-POST | /user/login | authentication service
-POST | /user/user | find user by id
-PUT | /user/info | update user information
-PUT | /user/cred | update user password only
-PUT | /user/pic | update a user's profile picture
-PUT | /user/master | update user to admin
+POST | /question/admin/add | inserting a question
+POST | /question/admin/delete | delete a question
+POST | /question/admin/addall | inserting all questions into a quiz
+POST | /question/forward | calculating correct points
+POST | /question/questions | finding questions by the quiz id
+POST | /question/admin/questions | finding questions by quiz id by admin
 
 #### Methods
 
 ```java
-public List<Users> getAllUsers()
+public QuestionsBankController(QuestionsBankService qbService, UserQuizScoreService uqsService)
 ```
 
-> Retrieves all users in the database.
+> INSERT DESCRIPTION HERE.
 
 ```java
-public User addNewUser(@RequestBody User user)
+public QuestionsBank insertQuestion (@RequestBody QuestionsBank qb)
 ```
 
-> Adds a new user to the database upon registration
+> INSERT DESCRIPTION HERE.
 
 ```java
-public User loginUser(@RequestBody User user)
+public List<String> deleteQuestion (@RequestBody QuestionsBank qb)
 ```
 
-> Compares login credentials with what is in the database, will return null is invalid.
+> INSERT DESCRIPTION HERE.
 
 ```java
-public User findUserById(@RequestBody User user)
+public List<QuestionsBank> insertAllQuestions (@RequestBody List<QuestionsBank> qbList)
 ```
 
-> Will pull a user from database by their ID or email.
+> INSERT DESCRIPTION HERE.
 
 ``` java
-public void updateInformation(@RequestBody User user)
-public void updatePassword(@RequestBody User user)
-public void updateProfilePic(@RequestBody User user)
-public void updateIsAdmin(@RequestBody User user)
+public Result calculatePoints (@RequestBody List<Question> qList)
+
+> INSERT DESCRIPTION HERE.
+
+```java
+public List<Question> getQuestionsByQuizId (@RequestBody QuestionsBank qb)
 ```
 
-> Will take in new user info and update the user in the database
+> INSERT DESCRIPTION HERE.
+
+```java
+public List<QuestionsBank> getQuestionsByQuizIdAdmin (@RequestBody QuestionsBank qb)
+```
+
+> INSERT DESCRIPTION HERE.
 
 [Back to top](#links)
 
