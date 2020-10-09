@@ -98,43 +98,36 @@ public List<QuestionsBank> getQuestionsByQuizIdAdmin (@RequestBody QuestionsBank
 #### Endpoints
 VERB | URL | USE
 --- | --- | ---
-PUT | /account/points | save new point total to db
-PUT | /account/points/a | add to account's points
-POST | /account/new | saves the new account
-POST | /account/account | find account by id
-POST | /account/accounts | find accounts by user id
+POST | /quiz/admin/add | inserting a quiz
+POST | /quiz/obtain/id | finding a quiz by the quiz id
+POST | /quiz/obtain/subject | finding a list of quizzes by subject id
+GET | /quiz/obtain/all | getting a list of all quizzes
 
 #### Methods
 
 ```java
-public void updatePoints(@RequestBody Account acc)
+public Quiz insertQuiz (@RequestBody Quiz q)
 ```
 
-> Takes in the new account point total and saves it to database
+> INSERT DESCRIPTION HERE.
 
 ``` java
-public void addPoints(@RequestBody Account acc)
+public Quiz findQuizById (@RequestBody Quiz q)
 ```
 
-> Will take the new points and add them to the account point total
+> INSERT DESCRIPTION HERE.
 
 ``` java
-public Account addAccount(@RequestBody Account acc)
+public List<Quiz> findQuizBySubjectId (@RequestBody Quiz q)
 ```
 
-> Takes in the new account and adds it to the database
+> INSERT DESCRIPTION HERE.
 
 ``` java
-public Account getAccountById(@RequestBody Account acc)
+public List<Quiz> getAllQuizzes()
 ```
 
-> Will return the account, from the database, by the id
-
-``` java
-public List<Account> findAccountByUserId(@RequestBody User acc)
-```
-
-> Will return accounts related to the user id and return a list
+> INSERT DESCRIPTION HERE.
 
 [Back to top](#links)
 
