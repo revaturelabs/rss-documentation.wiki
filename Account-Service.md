@@ -1,3 +1,18 @@
+### Links
+
+* [Summary](#summary)
+* [UserController](#usercontroller)
+  * [Endpoints](#endpoints)
+  * [Methods](#methods)
+* [AccountController](#accountcontroller)
+  * [Endpoints](#endpoints-1)
+  * [Methods](#methods-1)
+* [AccountTypeController](#accounttypecontroller)
+  * [Endpoints](#endpoints-2)
+  * [Methods](#methods-2)
+
+#### Summary
+
 The account microservice handles:
 
 - user creation
@@ -14,6 +29,8 @@ The account microservice handles:
 These requests are handled by three controllers: **UserController, AccountController, and AccountTypeController**
 
 Endpoints and methods are mapped out below.
+
+[Back to top](#links)
 
 ### UserController
 
@@ -64,6 +81,8 @@ public void updateIsAdmin(@RequestBody User user)
 
 > Will take in new user info and update the user in the database
 
+[Back to top](#links)
+
 ### AccountController
 
 #### Endpoints
@@ -107,6 +126,8 @@ public List<Account> findAccountByUserId(@RequestBody User acc)
 
 > Will return accounts related to the user id and return a list
 
+[Back to top](#links)
+
 ### AccountTypeController
 
 #### Endpoints
@@ -137,3 +158,5 @@ public void updateAccountType(@RequestBody AccountType accType)
 ```
 
 > Will update a current account type(for spelling errors, ect)
+
+[Back to top](#links)
