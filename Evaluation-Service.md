@@ -75,6 +75,7 @@ public List<QuestionsBank> insertAllQuestions (@RequestBody List<QuestionsBank> 
 
 ``` java
 public Result calculatePoints (@RequestBody List<Question> qList)
+```
 
 > INSERT DESCRIPTION HERE.
 
