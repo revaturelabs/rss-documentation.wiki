@@ -1,3 +1,10 @@
+### Links
+* [Summary](#summary)
+* [Endpoints](#endpoints)
+* [Methods](#methods)
+* [Model](#product)
+
+#### Summary
 The inventory microservice handles:
 
 - product creation*
@@ -11,7 +18,10 @@ These requests are handled by a single **ProductController.**
 
 Endpoints and methods are mapped out below.
 
+[Back to top](#links)
+
 #### Endpoints
+
 VERB | URL | USE
 --- | --- | ---
 GET | /inventory/main | creates test products
@@ -20,6 +30,8 @@ GET | /inventory/product | gets a list of all the products
 POST | /inventory/product | creates a new product
 PUT | /inventory/product | updates a product
 DELETE | /inventory/product/{id} | deletes a product by their id
+
+[Back to top](#links)
 
 #### Methods
 
@@ -59,6 +71,8 @@ public void deleteProductById(@PathVariable Long id)
 
 > Will delete a product.
 
+[Back to top](#links)
+
 #### Product (model)
 
 ``` java
@@ -74,3 +88,5 @@ public void deleteProductById(@PathVariable Long id)
     private String color;
 
 ```
+
+[Back to top](#links)
