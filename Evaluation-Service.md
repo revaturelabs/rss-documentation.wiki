@@ -160,42 +160,21 @@ public String insertSubject (@RequestBody Subject s)
 #### Endpoints
 VERB | URL | USE
 --- | --- | ---
-PUT | /account/points | save new point total to db
-PUT | /account/points/a | add to account's points
-POST | /account/new | saves the new account
-POST | /account/account | find account by id
-POST | /account/accounts | find accounts by user id
+POST | /userscore/obtain/taken | getting a list of long number for taken quizzes
+PUT | /userscore/quizzes | updates quiz attempts by the quiz id
 
 #### Methods
 
 ```java
-public void updatePoints(@RequestBody Account acc)
+public List<Long> getTakenQuiz (@RequestBody UserQuizScore uqs)
 ```
 
-> Takes in the new account point total and saves it to database
+> INSERT DESCRIPTION HERE.
 
 ``` java
-public void addPoints(@RequestBody Account acc)
+public UserQuizScore updateQuizAttempt (@RequestBody Quiz quiz)
 ```
 
-> Will take the new points and add them to the account point total
-
-``` java
-public Account addAccount(@RequestBody Account acc)
-```
-
-> Takes in the new account and adds it to the database
-
-``` java
-public Account getAccountById(@RequestBody Account acc)
-```
-
-> Will return the account, from the database, by the id
-
-``` java
-public List<Account> findAccountByUserId(@RequestBody User acc)
-```
-
-> Will return accounts related to the user id and return a list
+> INSERT DESCRIPTION HERE.
 
 [Back to top](#links)
