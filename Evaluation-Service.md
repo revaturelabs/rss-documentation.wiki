@@ -53,12 +53,6 @@ POST | /question/admin/questions | finding questions by quiz id by admin
 #### Methods
 
 ```java
-public QuestionsBankController(QuestionsBankService qbService, UserQuizScoreService uqsService)
-```
-
-> INSERT DESCRIPTION HERE.
-
-```java
 public QuestionsBank insertQuestion (@RequestBody QuestionsBank qb)
 ```
 
