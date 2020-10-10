@@ -48,7 +48,7 @@ POST | /question/admin/delete | delete a question
 POST | /question/admin/addall | inserting all questions into a quiz
 POST | /question/forward | calculating correct points
 POST | /question/questions | finding questions by the quiz id
-POST | /question/admin/questions | finding questions by quiz id by admin
+POST | /question/admin/questions | (admin is) finding questions by quiz id
 
 #### Methods
 
@@ -56,37 +56,37 @@ POST | /question/admin/questions | finding questions by quiz id by admin
 public QuestionsBank insertQuestion (@RequestBody QuestionsBank qb)
 ```
 
-> INSERT DESCRIPTION HERE.
+> (admin) saves a question to a quiz in the database
 
 ```java
 public List<String> deleteQuestion (@RequestBody QuestionsBank qb)
 ```
 
-> INSERT DESCRIPTION HERE.
+> (admin) removes a question from a quiz in the database
 
 ```java
 public List<QuestionsBank> insertAllQuestions (@RequestBody List<QuestionsBank> qbList)
 ```
 
-> INSERT DESCRIPTION HERE.
+> (admin) saves multiple questions to one or more quizzes in the database
 
 ``` java
 public Result calculatePoints (@RequestBody List<Question> qList)
 ```
 
-> INSERT DESCRIPTION HERE.
+> calculates score based on number of correct answers
 
 ```java
 public List<Question> getQuestionsByQuizId (@RequestBody QuestionsBank qb)
 ```
 
-> INSERT DESCRIPTION HERE.
+> retrieves questions based on their ID
 
 ```java
 public List<QuestionsBank> getQuestionsByQuizIdAdmin (@RequestBody QuestionsBank qb)
 ```
 
-> INSERT DESCRIPTION HERE.
+> (admin) retrieves questions based on ID provided in the frontend.
 
 [Back to top](#links)
 
@@ -106,25 +106,25 @@ GET | /quiz/obtain/all | getting a list of all quizzes
 public Quiz insertQuiz (@RequestBody Quiz q)
 ```
 
-> INSERT DESCRIPTION HERE.
+> saves a quiz to the database
 
 ``` java
 public Quiz findQuizById (@RequestBody Quiz q)
 ```
 
-> INSERT DESCRIPTION HERE.
+> retrieves quiz based on its ID number
 
 ``` java
 public List<Quiz> findQuizBySubjectId (@RequestBody Quiz q)
 ```
 
-> INSERT DESCRIPTION HERE.
+> retrieves quiz based on its subject ID
 
 ``` java
 public List<Quiz> getAllQuizzes()
 ```
 
-> INSERT DESCRIPTION HERE.
+> retrieves all quizzes
 
 [Back to top](#links)
 
@@ -144,13 +144,13 @@ POST | /subject/admin/add | inserting a subject
 public List<Subject> getAllSubjects()
 ```
 
-> INSERT DESCRIPTION HERE.
+> retrieves all subjects from the database
 
 ``` java
 public String insertSubject (@RequestBody Subject s)
 ```
 
-> INSERT DESCRIPTION HERE.
+> saves a subject to the database
 
 ### UserQuizScoreController
 
@@ -166,12 +166,12 @@ PUT | /userscore/quizzes | updates quiz attempts by the quiz id
 public List<Long> getTakenQuiz (@RequestBody UserQuizScore uqs)
 ```
 
-> INSERT DESCRIPTION HERE.
+> returns ID numbers of quizzes taken by a user based on their email
 
 ``` java
 public UserQuizScore updateQuizAttempt (@RequestBody Quiz quiz)
 ```
 
-> INSERT DESCRIPTION HERE.
+> saves updated quiz attempt(s) to the database
 
 [Back to top](#links)
