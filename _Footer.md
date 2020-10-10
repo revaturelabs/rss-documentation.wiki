@@ -1,1 +1,1 @@
-This is the homepage for the Revature Swagg Shop Documentation Wiki.
+Our documentation is fantastic. You're welcome.
