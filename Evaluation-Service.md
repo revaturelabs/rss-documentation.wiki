@@ -17,17 +17,20 @@
 #### Summary
 
 The evaluation microservice handles:
-**EDIT THESE, THEY ARE CURRENTLY FROM THE ACCOUNT SERVICES**
-- user creation
-- user information updates
-- user authentication
-- retrieving user information
-- user account creation
-- user account updates
-- user account retrieval
-- account type creation
-- account type updates
-- account type retrieval
+- question creation
+- question deletion
+- insertion of questions into quiz
+- point calculation
+- retrieval of questions by id
+- retrieval of questions by admin
+- quiz creation
+- retrieval of quiz by id
+- retrieval of quizzes by subject id
+- retrieval of all quizzes
+- retrieval of all subjects
+- subject creation
+- retrieval of list of quizzes taken
+- updates of quiz attempts by quiz id
 
 These requests are handled by four controllers: **QuestionsBankController, QuizController, SubjectController, and UserQuizScoreController**
 
