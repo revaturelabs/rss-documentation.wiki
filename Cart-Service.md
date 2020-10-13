@@ -4,9 +4,11 @@
 * [CartController](#cartcontroller)
   * [Endpoints](#endpoints)
   * [Methods](#methods)
+  * [Model](#cart-model)
 * [CartItemController](#cartitemcontroller)
   * [Endpoints](#endpoints-1)
   * [Methods](#methods-1)
+  * [Model](#cart-item-model)
 
 #### Summary
 
