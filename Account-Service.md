@@ -81,6 +81,20 @@ public void updateIsAdmin(@RequestBody User user)
 
 > Will take in new user info and update the user in the database
 
+#### User Model
+
+``` java
+private int userId;
+private String email;
+private String password;
+private byte[] profilePic;
+private String firstName;
+private String lastName;
+private boolean isAdmin;
+```
+
+
+
 [Back to top](#links)
 
 ### AccountController
@@ -126,6 +140,15 @@ public List<Account> findAccountByUserId(@RequestBody User acc)
 
 > Will return accounts related to the user id and return a list
 
+#### Account Model
+
+```java
+private int accID;
+private int userId;
+private int accTypeId;
+private int points;
+```
+
 [Back to top](#links)
 
 ### AccountTypeController
@@ -158,5 +181,12 @@ public void updateAccountType(@RequestBody AccountType accType)
 ```
 
 > Will update a current account type(for spelling errors, ect)
+
+#### Account Type Model
+
+``` java
+private int accTypeId;
+private String type;
+```
 
 [Back to top](#links)

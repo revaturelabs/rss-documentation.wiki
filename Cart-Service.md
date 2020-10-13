@@ -83,6 +83,15 @@ public void deleteCartById(
 
 > Deletes a Cart from the database based on Cart ID.
 
+#### Cart Model
+
+```java
+private int cartId;
+private int userId;
+private String name;
+private List<CartItem> cartItems;
+```
+
 [Back to top](#links)
 
 ### CartItemController
@@ -137,5 +146,14 @@ public void deleteCartItemById(
 ```
 
 > Deletes the CartItem object from the database based on CartItem ID
+
+#### Cart Item Model
+
+```java
+private int cartItemId;
+private Cart cart;
+private int productId;
+private int quantity;
+```
 
 [Back to top](#links)
