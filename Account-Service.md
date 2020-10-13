@@ -4,12 +4,15 @@
 * [UserController](#usercontroller)
   * [Endpoints](#endpoints)
   * [Methods](#methods)
+  * [Model](#user-model)
 * [AccountController](#accountcontroller)
   * [Endpoints](#endpoints-1)
   * [Methods](#methods-1)
+  * [Model](#account-model)
 * [AccountTypeController](#accounttypecontroller)
   * [Endpoints](#endpoints-2)
   * [Methods](#methods-2)
+  * [Model](#account-type-model)
 
 #### Summary
 
