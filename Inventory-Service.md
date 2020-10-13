@@ -67,7 +67,7 @@ public void deleteProductById(@PathVariable Long id)
 
 > Will delete a product.
 
-#### Product Model
+#### Product
 
 ``` java
 private Long id;
