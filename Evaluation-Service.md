@@ -13,6 +13,7 @@
 * [UserQuizScoreController](#UserQuizScoreController)
   * [Endpoints](#endpoints-2)
   * [Methods](#methods-2)
+* [Entity Relational Diagram](#entity-relational-diagram)
 
 #### Summary
 
@@ -173,5 +174,9 @@ public UserQuizScore updateQuizAttempt (@RequestBody Quiz quiz)
 ```
 
 > saves updated quiz attempt(s) to the database
+
+### Entity Relational Diagram
+
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/evaluation_erd.png"/>
 
 [Back to top](#links)

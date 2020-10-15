@@ -1,6 +1,10 @@
-This client consists of several modules, most importantly: **Cart, Quiz, User, and Inventory**
+This is the overall project structure:
 
-<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/Project_Architecture.png" width="450" height="400" />
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/Project_Architecture.png" width="450" height="391" />
+
+Data is saved to in-memory H2 databases that do not persist once the specific server stops running.
+
+This client consists of several modules, most importantly: **Cart, Quiz, User, and Inventory**
 
 ### Common
 
@@ -9,6 +13,8 @@ The common component includes:
 - a breadcrumb service
 
 ### LandingPage
+
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/landingpage_module.png" width="240" height="216" />
 
 The LandingPage module includes:
 - an authentication component
@@ -19,6 +25,8 @@ The LandingPage module includes:
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/cart_module.png" width="240" height="208" />
 
+The Cart module includes:
+
 - the cart and cart item models
 - the service associated with querying the cart backend server
 - the select cart component
@@ -26,7 +34,9 @@ The LandingPage module includes:
 
 ### Quiz
 
-<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/quiz_module.png" width="400" height="200" />
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/quiz_module.png" width="400" height="179" />
+
+The Quiz module includes:
 
 - an Admin component
   - an edit quiz component
@@ -41,6 +51,8 @@ The LandingPage module includes:
 
 ### User
 
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/user_module.png" width="240" height="221" />
+
 The User module includes:
 - an Admin component
   - an admin inventory component
@@ -50,6 +62,8 @@ The User module includes:
 - the account and user models
 
 ### Inventory
+
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/inventory_module.png" width="240" height="207" />
 
 The app-inventory module includes:
 - the service associated with querying the inventory backend server
