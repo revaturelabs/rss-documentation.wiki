@@ -1,9 +1,3 @@
-This is the overall project structure:
-
-<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/Project_Architecture.png" width="450" height="391" />
-
-Data is saved to in-memory H2 databases that do not persist once the specific server stops running.
-
 This client consists of several modules, most importantly: **Cart, Quiz, User, and Inventory**
 
 ### Common
