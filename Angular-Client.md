@@ -1,5 +1,7 @@
 This client consists of several modules, most importantly: **Cart, Quiz, User, and Inventory**
 
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/Project_Architecture.png" width="450" height="400" />
+
 ### Common
 
 The common component includes:
@@ -15,7 +17,8 @@ The LandingPage module includes:
 
 ### Cart
 
-The cart module includes:
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/cart_module.png" width="240" height="208" />
+
 - the cart and cart item models
 - the service associated with querying the cart backend server
 - the select cart component
@@ -23,7 +26,8 @@ The cart module includes:
 
 ### Quiz
 
-The Quiz module includes:
+<img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/quiz_module.png" width="400" height="200" />
+
 - an Admin component
   - an edit quiz component
   - an add quiz component
