@@ -9,21 +9,21 @@
   * [User](#user)
   * [Inventory](#inventory)
 
-# Summary
+## Summary
 
-This client consists of several modules, most importantly: **Cart, Quiz, User, and Inventory**
+This client consists of several modules, most importantly: `Cart`, `Quiz`, `User`, and `Inventory`
 
-# Components
+## Components
 
-## Common
+### Common
 
 The common component includes:
 - a header component
 - a breadcrumb service
 
-# Modules
+## Modules
 
-## LandingPage
+### LandingPage
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/landingpage_module.png" width="240" height="216" />
 
@@ -32,7 +32,7 @@ The LandingPage module includes:
 - a landing page component
 - a login page component
 
-## Cart
+### Cart
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/cart_module.png" width="240" height="208" />
 
@@ -43,7 +43,7 @@ The Cart module includes:
 - the select cart component
 - the shopping cart component
 
-## Quiz
+### Quiz
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/quiz_module.png" width="400" height="179" />
 
@@ -60,7 +60,7 @@ The Quiz module includes:
 - the service associated with querying the evaluation backend server
 - the questions, quiz, quizSubmit, subject, and test-quiz-page-data models
 
-## User
+### User
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/user_module.png" width="240" height="221" />
 
@@ -72,7 +72,7 @@ The User module includes:
 - the service associated with querying the account backend server
 - the account and user models
 
-## Inventory
+### Inventory
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/inventory_module.png" width="240" height="207" />
 
