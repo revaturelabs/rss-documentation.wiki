@@ -1,24 +1,24 @@
-### Links
+# Links
 * [Summary](#summary)
 * [Endpoints](#endpoints)
 * [Methods](#methods)
 * [Model](#product)
 
-#### Summary
+## Summary
 The inventory microservice handles:
 
-- product creation*
+- product creation<sup>[[1]](#footnote)</sup>
 - product retrieval
 - product updates
 - product deletion
 
-*creates test products as well as adds new products
+<a name="footnote">[1]</a>: creates test products as well as adds new products
 
-These requests are handled by a single **ProductController.**
+These requests are handled by a single `ProductController`.
 
 Endpoints and methods are mapped out below.
 
-#### Endpoints
+## Endpoints
 
 VERB | URL | USE
 --- | --- | ---
@@ -29,45 +29,57 @@ POST | /inventory/product | creates a new product
 PUT | /inventory/product | updates a product
 DELETE | /inventory/product/{id} | deletes a product by their id
 
-#### Methods
+## Methods
+
+### Add test data for products
 
 ``` java
 public void getProductById()
 ```
 
-> Creates test products.
+Creates test products.
+
+### Find product by its ID
 
 ``` java
 public Product getProductById(@PathVariable Long id)
 ```
 
-> Will return the product based on the given ID.
+Will return the product based on the given ID.
+
+### Find all products
 
 ``` java
-public List<Product> getAllProduct()
+public List<ProductgetAllProduct()
 ```
 
-> Will return a list of all products.
+Will return a list of all products.
+
+### Add new product
 
 ``` java
 public Product createProductById(@RequestBody Product product)
 ```
 
-> Will create a new product.
+Will create a new product.
+
+### Update product
 
 ``` java
 public Product updateProduct(@RequestBody Product product)
 ```
 
-> Will update a product.
+Will update a product.
+
+### Delete product
 
 ``` java
 public void deleteProductById(@PathVariable Long id)
 ```
 
-> Will delete a product.
+Will delete a product.
 
-#### Product
+## Product
 
 ``` java
 private Long id;
