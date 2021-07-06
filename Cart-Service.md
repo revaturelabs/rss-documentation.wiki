@@ -1,4 +1,4 @@
-### Links
+# Links
 
 * [Summary](#summary)
 * [CartController](#cartcontroller)
@@ -10,7 +10,7 @@
   * [Methods](#methods-1)
   * [Model](#cart-item-model)
 
-#### Summary
+## Summary
 
 The cart microservice handles:
 
@@ -23,7 +23,7 @@ The cart microservice handles:
 - cart item retrieval
 - cart item deletion
 
-These requests are handled by two controllers: **CartItemController and CartController**
+These requests are handled by two controllers: `CartItemController` and `CartController`
 
 There is a DevController but it is for development purposes only and should probably be phased out in future iterations.
 
@@ -31,9 +31,9 @@ Endpoints and methods are mapped out below.
 
 [Back to top](#links)
 
-### CartController
+# CartController
 
-#### Endpoints
+## Endpoints
 VERB | URL | USE
 --- | --- | ---
 POST | /cart | saves cart to db
@@ -43,7 +43,9 @@ PUT | /cart | update cart
 DELETE | /cart/{id} | delete cart
 
 
-#### Methods
+## Methods
+
+### Create new cart
 
 ``` java
 public Cart createCart(
@@ -51,15 +53,19 @@ public Cart createCart(
       @RequestBody Cart cart)
 ```
 
-> Saves the Cart object to the database.
+Saves the Cart object to the database.
+
+### Find all carts by user ID
 
 ``` java
-public List<Cart> getCartsByUserId(
+public List<CartgetCartsByUserId(
     @ApiParam(value = "User ID", required = true)
     @PathVariable("id") int userId)
 ```
 
-> Retrieves a list of Carts with the matching User ID.
+Retrieves a list of Carts with the matching User ID.
+
+### Find cart by its ID
 
 ``` java
 public Cart getCartById(
@@ -67,7 +73,9 @@ public Cart getCartById(
     @PathVariable("id") int id)
 ```
 
-> Retrieves an individual Cart by Cart ID.
+Retrieves an individual Cart by Cart ID.
+
+### Update existing cart
 
 ``` java
 public Cart updateCart(
@@ -75,7 +83,9 @@ public Cart updateCart(
     @RequestBody Cart cart)
 ```
 
-> Updates an already existing Cart based on Cart ID.
+Updates an already existing Cart based on Cart ID.
+
+### Delete cart
 
 ``` java
 public void deleteCartById(
@@ -83,22 +93,22 @@ public void deleteCartById(
     @PathVariable("id") int id)
 ```
 
-> Deletes a Cart from the database based on Cart ID.
+Deletes a Cart from the database based on Cart ID.
 
-#### Cart Model
+## Cart Model
 
 ```java
 private int cartId;
 private int userId;
 private String name;
-private List<CartItem> cartItems;
+private List<CartItemcartItems;
 ```
 
 [Back to top](#links)
 
-### CartItemController
+# CartItemController
 
-#### Endpoints
+## Endpoints
 
 VERB | URL | USE
 --- | --- | ---
@@ -109,13 +119,17 @@ PUT | /cartitem | update cartItem
 DELETE | /cartitem/{id} | delete cartItem
 
 
-#### Methods
+## Methods
+
+### Add new cart item
 
 ``` java
 public CartItem createCartItem(@RequestBody CartItem ci)
 ```
 
-> Saves the CartItem object to the database. If a CartItem with a matching Cart and Product ID already exists in the database the existing CartItem will add the passed CartItem's quantity to its own.
+Saves the CartItem object to the database. If a CartItem with a matching Cart and Product ID already exists in the database the existing CartItem will add the passed CartItem's quantity to its own.
+
+### Get cart item by its ID
 
 ``` java
 public CartItem getCartItemById(
@@ -123,15 +137,19 @@ public CartItem getCartItemById(
     @PathVariable("id") int id)
 ```
 
-> Gets the CartItem object based on the CartItem ID.
+Gets the CartItem object based on the CartItem ID.
+
+### Get all items by cart ID
 
 ``` java
-public List<CartItem> getAllCartItems(
+public List<CartItemgetAllCartItems(
     @ApiParam(value = "Cart ID", required = true)
     @PathVariable("id") int cartId)
 ```
 
-> Returns all CartItems that have the matching Cart by Cart ID
+Returns all CartItems that have the matching Cart by Cart ID
+
+### Update cart item in database
 
 ``` java
 public CartItem updateCartItem(
@@ -139,7 +157,9 @@ public CartItem updateCartItem(
     @RequestBody CartItem ci)
 ```
 
-> Updates the CartItem object in the database.
+Updates the CartItem object in the database.
+
+### Delete cart item
 
 ``` java
 public void deleteCartItemById(
@@ -147,9 +167,9 @@ public void deleteCartItemById(
     @PathVariable("id") int id)
 ```
 
-> Deletes the CartItem object from the database based on CartItem ID
+Deletes the CartItem object from the database based on CartItem ID
 
-#### Cart Item Model
+## Cart Item Model
 
 ```java
 private int cartItemId;
