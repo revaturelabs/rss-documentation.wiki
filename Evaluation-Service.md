@@ -1,4 +1,4 @@
-### Links
+# Links
 
 * [Summary](#summary)
 * [QuestionsBankController](#QuestionsBankController)
@@ -15,7 +15,7 @@
   * [Methods](#methods-2)
 * [Entity Relational Diagram](#entity-relational-diagram)
 
-#### Summary
+## Summary
 
 The evaluation microservice handles:
 - question creation
@@ -33,15 +33,15 @@ The evaluation microservice handles:
 - retrieval of list of quizzes taken
 - updates of quiz attempts by quiz id
 
-These requests are handled by four controllers: **QuestionsBankController, QuizController, SubjectController, and UserQuizScoreController**
+These requests are handled by four controllers: `QuestionsBankController`, `QuizController`, `SubjectController`, and `UserQuizScoreController`
 
 Endpoints and methods are mapped out below.
 
 [Back to top](#links)
 
-### QuestionsBankController
+# QuestionsBankController
 
-#### Endpoints
+## Endpoints
 VERB | URL | USE
 --- | --- | ---
 POST | /question/admin/add | inserting a question
@@ -51,49 +51,61 @@ POST | /question/forward | calculating correct points
 POST | /question/questions | finding questions by the quiz id
 POST | /question/admin/questions | (admin is) finding questions by quiz id
 
-#### Methods
+## Methods
+
+### Add question to quiz (admin-only)
 
 ```java
 public QuestionsBank insertQuestion (@RequestBody QuestionsBank qb)
 ```
 
-> (admin) saves a question to a quiz in the database
+(admin) saves a question to a quiz in the database
+
+### Delete question from quiz (admin-only)
 
 ```java
-public List<String> deleteQuestion (@RequestBody QuestionsBank qb)
+public List<StringdeleteQuestion (@RequestBody QuestionsBank qb)
 ```
 
-> (admin) removes a question from a quiz in the database
+(admin) removes a question from a quiz in the database
+
+### Add multiple questions to one or more quizzes (admin-only)
 
 ```java
-public List<QuestionsBank> insertAllQuestions (@RequestBody List<QuestionsBank> qbList)
+public List<QuestionsBankinsertAllQuestions (@RequestBody List<QuestionsBankqbList)
 ```
 
-> (admin) saves multiple questions to one or more quizzes in the database
+(admin) saves multiple questions to one or more quizzes in the database
+
+### Calculate score
 
 ``` java
-public Result calculatePoints (@RequestBody List<Question> qList)
+public Result calculatePoints (@RequestBody List<QuestionqList)
 ```
 
-> calculates score based on number of correct answers
+calculates score based on number of correct answers
+
+### Find all questions by quiz ID
 
 ```java
-public List<Question> getQuestionsByQuizId (@RequestBody QuestionsBank qb)
+public List<QuestiongetQuestionsByQuizId (@RequestBody QuestionsBank qb)
 ```
 
-> retrieves questions based on their ID
+retrieves questions based on their ID
+
+### Find all questions by quiz ID (admin-only)
 
 ```java
-public List<QuestionsBank> getQuestionsByQuizIdAdmin (@RequestBody QuestionsBank qb)
+public List<QuestionsBankgetQuestionsByQuizIdAdmin (@RequestBody QuestionsBank qb)
 ```
 
-> (admin) retrieves questions based on ID provided in the frontend.
+(admin) retrieves questions based on ID provided in the frontend.
 
 [Back to top](#links)
 
-### QuizController
+# QuizController
 
-#### Endpoints
+## Endpoints
 VERB | URL | USE
 --- | --- | ---
 POST | /quiz/admin/add | inserting a quiz
@@ -101,37 +113,45 @@ POST | /quiz/obtain/id | finding a quiz by the quiz id
 POST | /quiz/obtain/subject | finding a list of quizzes by subject id
 GET | /quiz/obtain/all | getting a list of all quizzes
 
-#### Methods
+## Methods
+
+### Add new quiz
 
 ```java
 public Quiz insertQuiz (@RequestBody Quiz q)
 ```
 
-> saves a quiz to the database
+saves a quiz to the database
+
+### Find quiz by ID
 
 ``` java
 public Quiz findQuizById (@RequestBody Quiz q)
 ```
 
-> retrieves quiz based on its ID number
+retrieves quiz based on its ID number
+
+### Find quiz by subject ID
 
 ``` java
-public List<Quiz> findQuizBySubjectId (@RequestBody Quiz q)
+public List<QuizfindQuizBySubjectId (@RequestBody Quiz q)
 ```
 
-> retrieves quiz based on its subject ID
+retrieves quiz based on its subject ID
+
+### Find all quizzes
 
 ``` java
-public List<Quiz> getAllQuizzes()
+public List<QuizgetAllQuizzes()
 ```
 
-> retrieves all quizzes
+retrieves all quizzes
 
 [Back to top](#links)
 
-### SubjectController
+# SubjectController
 
-#### Endpoints
+## Endpoints
 
 VERB | URL | USE
 --- | --- | ---
@@ -139,43 +159,51 @@ GET | /subject/obtain/all | getting a list of all subjects
 POST | /subject/admin/add | inserting a subject
 
 
-#### Methods
+## Methods
+
+### Find all subjects
 
 ``` java
-public List<Subject> getAllSubjects()
+public List<SubjectgetAllSubjects()
 ```
 
-> retrieves all subjects from the database
+retrieves all subjects from the database
+
+### Add new subject
 
 ``` java
 public String insertSubject (@RequestBody Subject s)
 ```
 
-> saves a subject to the database
+saves a subject to the database
 
-### UserQuizScoreController
+# UserQuizScoreController
 
-#### Endpoints
+## Endpoints
 VERB | URL | USE
 --- | --- | ---
 POST | /userscore/obtain/taken | getting a list of long number for taken quizzes
 PUT | /userscore/quizzes | updates quiz attempts by the quiz id
 
-#### Methods
+## Methods
+
+### Find all quizzes taken by user based on user's email
 
 ```java
-public List<Long> getTakenQuiz (@RequestBody UserQuizScore uqs)
+public List<LonggetTakenQuiz (@RequestBody UserQuizScore uqs)
 ```
 
-> returns ID numbers of quizzes taken by a user based on their email
+returns ID numbers of quizzes taken by a user based on their email
+
+### Update quiz attempts
 
 ``` java
 public UserQuizScore updateQuizAttempt (@RequestBody Quiz quiz)
 ```
 
-> saves updated quiz attempt(s) to the database
+saves updated quiz attempt(s) to the database
 
-### Entity Relational Diagram
+# Entity Relational Diagram
 
 <img src="https://raw.githubusercontent.com/revaturelabs/rss-documentation/master/diagrams/evaluation_erd.png"/>
 
