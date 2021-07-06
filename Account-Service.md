@@ -29,7 +29,7 @@ The account microservice handles:
 - account type updates
 - account type retrieval
 
-These requests are handled by three controllers: **UserController, AccountController, and AccountTypeController**
+These requests are handled by three controllers: `UserController`, `AccountController`, and `AccountTypeController`
 
 Endpoints and methods are mapped out below.
 
